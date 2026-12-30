@@ -15,5 +15,5 @@ jobs:
   runs-on: ubuntu-latest
   steps:
     - name: Deploay App manual
-      run: echo "check for running manual app ....."
+      run: echo "check for running manual app .. ${{inputs.environment}}"
 
