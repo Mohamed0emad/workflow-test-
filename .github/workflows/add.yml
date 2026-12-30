@@ -6,5 +6,5 @@ jobs:
   handel_incedint:
     runs-on: ubuntu-latest
     steps:
-     - name: workflow manual api calls
-     - run: echo "hello for api calls workflow"
+    - name: workflow manual with api calls 
+    - run: echo "hello for api calls workflow"
