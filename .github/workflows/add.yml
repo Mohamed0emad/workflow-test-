@@ -1,10 +1,10 @@
 on:
   repository_dispatch:
-   types: [incident_report]
-   
+    types: [incident_report]
+
 jobs:
-  handel_incedint:
+  handle_incident:
     runs-on: ubuntu-latest
     steps:
-    - name: workflow manual with api calls 
-    - run: echo "hello for api calls workflow"
+      - name: Workflow triggered by API call
+        run: echo "Hello from the API-triggered workflow"
