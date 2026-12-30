@@ -1,0 +1,10 @@
+on: 
+  workflow_dispatch: 
+
+ jobs:
+  deploay:
+    runs-on: ubuntu-latest
+    steps:
+     - name: Deploay APP manual
+       run: echo "check for running manual app ....."
+
