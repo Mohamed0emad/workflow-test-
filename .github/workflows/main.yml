@@ -1,0 +1,13 @@
+on:
+  schedule:
+    - cron: "0 10 * * *"
+
+jobs:
+  daily-task:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print test
+        run: echo "running scheduled task"
+        
+    
+    
