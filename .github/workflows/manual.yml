@@ -2,9 +2,9 @@ on:
   workflow_dispatch: 
 
 jobs:
- deploay:
+ deploy:
   runs-on: ubuntu-latest
   steps:
-    - name: Deploay APP manual
+    - name: Deploay App manual
       run: echo "check for running manual app ....."
 
